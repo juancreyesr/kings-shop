@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design Tokens (duplicated with page's <style> for convenience; safe to remove here if desired) */
+:root {
+  --brand-50:#E6F9FF;
+  --brand-100:#C0F0FF;
+  --brand-200:#96E4FA;
+  --brand-300:#66D4F2;
+  --brand-400:#33C3EE;
+  --brand-500:#00B2E3;
+  --brand-600:#0096C2;
+  --brand-700:#007A9F;
+  --brand-800:#005F73;
+  --brand-900:#003B47;
+  --brand-500-rgb:0,178,227;
+
+  --bg:#0B0B0B; --bg-rgb:11,11,11;
+  --card:#121212;
+  --fg:#ffffff;
+  --muted:rgba(255,255,255,.72);
+  --border:rgba(255,255,255,.10);
+  --muted-bg:rgba(255,255,255,.05);
+}
+[data-theme='light'] {
+  --bg:#ffffff; --bg-rgb:255,255,255;
+  --card:#f6f6f6;
+  --fg:#0b0b0b;
+  --muted:rgba(0,0,0,.65);
+  --border:rgba(0,0,0,.12);
+  --muted-bg:rgba(0,0,0,.06);
+}

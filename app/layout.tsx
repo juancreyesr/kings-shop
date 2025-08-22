@@ -1,0 +1,14 @@
+export const metadata = {
+  title: "Kings Sportswear Store",
+  description: "Ecommerce de Kings Sportswear",
+};
+
+import "./globals.css";
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="es">
+      <body className="antialiased">{children}</body>
+    </html>
+  );
+}
